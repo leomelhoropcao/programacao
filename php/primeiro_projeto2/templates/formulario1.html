@@ -1,0 +1,21 @@
+﻿<!DOCTYPE HTML>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+</head>
+<body>
+	<form method="post" action="formulario1.php">
+		<p><input type="text" name="nome" placeholder="Nome do Usuário" required="required"/></p>
+		<p><input type="text" name="cidade" placeholder="Cidade" required="required"/></p>
+		<p><input type="text" name="email" placeholder="E-mail" required="required"/></p>
+		<p><input type="submit" name="Enviar"/></p>
+	
+	</form>
+	
+	<div id="exibir">
+		<p>Nome: {$nome}</p>
+		<p>Cidade: {$cidade}</p>
+		<p>E-mail: {$email}</p>
+	</div>
+</body>
+</html>

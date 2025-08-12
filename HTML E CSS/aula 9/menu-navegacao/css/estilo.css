@@ -1,0 +1,4 @@
+﻿*{list-style:none; text-decoration:none;}
+    #menu ul li{display:inline; padding:30px 0; background:url(../imagens/bola.png) no-repeat 0px; padding-left:22px;}
+	#menu ul li a{font:normal 12px arial; color:#000;}
+	#menu ul li a:hover{text-decoration:underline;}

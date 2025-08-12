@@ -1,0 +1,41 @@
+*{margin:0; padding:0; list-style:none; text-decoration:none }
+body{background:#141718; text-align:center;}
+#header{width:100%; height:500px; position:relative; z-index:2; margin:auto; background:#FFF;}
+
+    h1{font:normal 60px verdana; color:#FFF; text-align:center; position:relative; line-height: 60px;}
+    h3{font:normal 30px verdana; color:#FFF; text-align:center; position:relative; line-height: 30px; margin-top:150px}
+    nav{width:1003px;  position:relative; text-align:center; line-height:3px;}
+    nav a{color:#FFF; font:normal 20px verdana; margin:0 20px; text-align:center; line-height:3px;}
+    nav a:hover{color:purple;}
+    #fixa-header{width:100%; height:80px; clear:both;}
+    #banner{width:100%; height: 550px; background:#4B0082; position:absolute; background:url(../img/imagem1.jpg) no-repeat center; background-size:cover; background-position:center;}
+    #area-header{width:1003px; height:100px; margin-left:450px; background:#4B0082; position:absolute; margin-top:510px; line-height:2px;}
+
+
+        /* container */
+ #container{width:1003px; height:1294px; margin-left:450px; margin-top:110px; background:#CCCCCC; position:relative;}
+ .figure{position: relative;}
+ #left{float:left; margin-top:20px; margin-left:20px;}
+ #center{float:left; margin-top:20px; margin-left:100px;}
+ #right{float:right; margin-top:20px; margin-right:20px;}
+ 
+ #MAD{font:bold 20px arial; width:230px; height:22px; display: block; background:#A0B1C3; margin-left:5px; position:absolute; text-align:center;}
+ #MCA{font:bold 20px arial; width:230px; height:22px; display: block; background:#DD84FF; margin-left:10px; margin-right:10px; position:absolute; text-align:center;}
+ #FEST{font:bold 20px arial; width:230px; height:22px; display: block; background:#FFFF99; margin-right:5px; position:absolute; text-align:center;}
+
+    /* shows */
+#ret1{float:left; width:246px; height:246px; background:purple; position:relative; margin-top:100px; margin-left:20px;}
+#ret2{float:left; width:246px; height:246px; background:purple; position:relative; margin-top:100px; margin-left:100px;}
+#ret3{float:right; width:246px; height:246px; background:purple; position:relative; margin-top:100px; margin-right:40px;}
+.num{font:bold 22px arial; text-align:left; margin-top:10px; margin-left:10px; position:relative; color:yellow;}
+.tit{font:bold 18px arial; text-align:left; margin-top:5px; margin-left:10px; position:relative; color:#FFF;}
+.text{font:bold 14px arial; text-align:center; margin-top:30px; margin-left:10px; position:relative; color:#FFF;}
+.text2{font:bold 14px arial; text-align:center; margin-top:10px; margin-left:10px; position:relative; color:#FFF;}
+.ver{float:right; position:absolute; margin-left:82px; margin-top:5px;}
+
+    /* eventos */
+#eventos{margin-top:35px; text-align:center; }
+.ban{position:relative; top:0px; left:0px;}
+.set{position:relative; }
+.datas{position: absolute; top:7px; left:20px; text-align:center;}
+.data{font:bold 22px arial; color:yellow; position:absolute; top:20px; left:33px;}

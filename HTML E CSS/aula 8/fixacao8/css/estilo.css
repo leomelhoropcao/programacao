@@ -1,0 +1,45 @@
+﻿*{margin:0; padding:0; list-style:none; text-decoration:none; cursor:default;}
+body{background:#141718; text-align:center;}
+#header{width:100%; height:400px; position:relative; background:url(../imagens/imagem1.jpg) no-repeat center;
+background-size:cover; background-position:center;}
+#titulo{position:absolute; left:810px; top:100px;}
+#linha-1{font:normal 30px arial; text-align:left; color:#FFF;}
+#linha-2{font:normal 60px arial; text-align:left; color:#FFF;}
+#nav{width:1000px; height:90px; position:relative; left:450px; top:370px; background:purple;}
+.menu{margin:5px 15px; float:left;}
+.ajuste-cartola{float:left;}
+.ajuste-texto{font:normal 22px arial; color:#FFF; float:left; margin-left:5px; line-height:80px; cursor:pointer;}
+.ajuste-texto:hover{color:grey}
+
+#section{width:1000px; height:1294; background:#CCCCCC; position:relative; left:445px; top:60px;}
+#left{float:left; margin:50px 20px 0 20px;}
+#right{float:right; margin:50px 20px 0 20px;}
+#center{margin:20px; float:left; margin:50px 80px 0 80px;}
+.figure{position:relative;}
+#h2-1{position:absolute; bottom:15px; left:0px; display:block; width:256px; height:30px; text-align:center; line-height:30px;
+background:#A0B1C3; font:normal 20px arial; color:black;}
+#h2-2{position:absolute; bottom:15px; left:0px; display:block; width:256px; height:30px; text-align:center; line-height:30px;
+background:#DD84FF; font:normal 20px arial; color:black;}
+#h2-3{position:absolute; bottom:15px; left:0px; display:block; width:256px; height:30px; text-align:center; line-height:30px;
+background:#FFFF99; font:normal 20px arial; color:black;}
+
+.shows{width:246px; height:246px; float:left; position:relative; margin:35px; background:purple; text-align:left;}
+.titulo-numero{font:normal 22px arial; color:yellow; margin:7px 0 0 7px;}
+.titulo-show{font:normal 18px arial; color:#FFF; margin:7px 0 0 15px;}
+.texto-caixa{font:normal 14px arial; color:#FFF; margin:7px 0 0 15px;}
+.vermais{position:absolute; bottom:-40px; right:-40px; cursor:pointer;}
+
+#eventos{margin-top:35px; text-align:center;}
+#h2-eventos{font:normal 30px arial; color:black; line-height:60px;}
+.figure-eventos{position:relative; top:0px; left:0px;}
+.img-eventos{position:relative;}
+.data{position:absolute; top:7px; left:20px; text-align:center;}
+.datas{position:absolute; top:20px; left:33px; font:normal 25px arial; color:yellow;}
+
+footer{width:1000px; height:200px; background:black; position:relative; left:445px; margin-top:50px;}
+#div-redesociais{width:650px; height:150px; position:relative; left:150px; top:20px;}
+#texto-footer{position:relative; font:normal 33px times; color:#FFF; line-height:150px;}
+#insta{position:absolute; top:-10px; left:-30px; right:; bottom:; cursor:pointer;}
+#face{position:absolute; top:; left:-30px; right:; bottom:-10px; cursor:pointer;}
+#twitter{position:absolute; top:-10px; left:; right:-30px; bottom:; cursor:pointer;}
+#googlemais{position:absolute; top:; left:; right:-30px; bottom:-10px; cursor:pointer;}

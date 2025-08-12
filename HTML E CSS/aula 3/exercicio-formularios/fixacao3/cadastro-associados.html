@@ -1,0 +1,44 @@
+<!DOCTYPE HTML>
+<html lang="pt-br">
+<head>
+ <meta charset="utf-8"/>
+ <title>Cadastro de associados</title>
+</head>
+<body>
+ <h1>Cadastro de associados</h1>
+  <form method="post" action="">
+   <table>
+    <tr>
+     <td>Nome:</td>
+     <td><input type="text" name="nome" size="60"></td>
+     <td>Sexo:<input type="radio" name="sexo-feminino" value="f">Feminino
+     <input type="radio" name="sexo-masculino" value="f">Masculino</td>
+    </tr>
+    <tr>
+     <td>E-mail:</td>
+     <td><input type="text" name="email" size="60"></td>
+    </tr>
+    <tr>
+     <td>Esportes que aprecia:</td>
+     <td>
+      <input type="checkbox" name="futebol" value="f">Futebol
+      <input type="checkbox" name="volei" value="v">Volêi
+      <input type="checkbox" name="basquete" value="b">Basquete
+      <input type="checkbox" name="tenis" value="t">Tênis
+     </td>
+     <td>Outro:<input type="text" name="outro-esporte" size="20"></td>
+    </tr>
+    <tr>
+     <td colspan="1">Comentário sobre o esporte preferido</td>
+    </tr>
+    <tr>
+     <td colspan="3"><textarea name="comentario" cols="60" rows="6"></textarea></td>
+    </tr>
+    <tr>
+     <td><input type="submit" value="Enviar">
+     <input type="reset" value="Limpar"></td>
+    </tr>
+   </table>
+  </form>
+ </body>
+</html>

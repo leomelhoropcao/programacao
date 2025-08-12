@@ -1,0 +1,17 @@
+﻿*{margin:0; padding:0; list-style:none; text-decoration:none; text-align:left;}
+header div{float:left; width:190px; height:270px; margin:5px; background:linear-gradient(to bottom, orange, yellow);}
+header div nav{text-align:center; padding-top:25px;}
+header div nav a{font:normal 23px arial; color:black; line-height:45px;}
+header div nav a:hover{color:orange;}
+#banner{float:left; margin:5px; border-radius:20px 0 20px 0;}
+#informativo{clear:both; width:800px; height:70px; background:orange; margin-top:5px; margin-left:5px; position:relative; }
+h2{position:absolute; top:20px; left:20px; font:normal 23px arial; color:black;}
+article{max-width:600px; margin:5px;}
+.data-evento{float:left; margin:5px 15px;}
+.data{float:left; position:relative; width:100px; height:70px; text-align:center; border-radius:10px; 
+border:3px solid grey;}
+.texto-data{font:normal 23px arial; color:black; position:absolute; top:25px; left:20px;}
+.evento{float:left; position:relative; top:15px; width:150px; height:45px; text-align:center; background:grey;}
+.texto-evento{position:absolute; top:10px; left:10px;  font:normal 23px arial; color:yellow;}
+.imagens1{clear:both; float:left; margin:5px; border-radius:45px; border:3px solid grey;}
+.imagens{float:left; margin:5px; border-radius:45px; border:3px solid grey;}

@@ -1,0 +1,55 @@
+﻿<!DOCTYPE HTML>
+<html lang="pt-br">
+    <head>
+	    <title>Fixação 1</title>
+		<style>
+            *{margin:0; padding:0; font-family:arial; list-style:none; text-decoration:none;}
+			body{background:#1C1C1C;}
+			header{width:1000px; height:100px; margin:5px; margin:auto;}
+			#logo{float:left; display:block; width:100px; height:100px; border:1px solid white; text-align:center; color:lightgray; 
+			font:normal 26px arial; line-height:100px; }
+			nav{float:right; padding-top:30px;  }
+			nav a{margin:0 10px; line-height:100px; font:normal 26px arial; color:lightgrey;}
+			section{margin:auto; margin-top:30px; width:1000px; height:auto;}
+			#div1{margin:auto; clear:both; width:490px; height:350px; background:lightgrey; margin:5px 2px; float:left;}
+			#div2{margin:auto; width:490px; height:350px; background:lightgrey; margin:5px 2px; float:left;}
+			
+			@media (max-width:800px){
+			    header{width:100%; height:auto; margin:5px;}
+			    #logo{float:none; width:100px; height:100px; border:1px solid white; text-align:center; color:lightgray; 
+			font:normal 26px arial; line-height:100px; margin:auto;}
+			    nav{margin:auto; clear:both; width:100%; text-align:center;}
+				nav a{float:none; padding:0 10px; line-height:100px; font:normal 26px arial; color:lightgrey;}
+				section{width:100%; margin-top:20px;}
+				#div1{float:none; margin:auto; margin-bottom: 5px;clear:both; width:490px; height:350px; background:lightgrey;}
+				#div2{float:none; margin:auto; clear:both; width:490px; height:350px; background:lightgrey;}
+				
+				@media (max-width:700px){
+				    nav a{margin:0 4px;}
+				}
+				
+				@media (max-width:600px){
+				    nav a{font:normal 22px arial; margin:0 3px;}
+				}
+				@media (max-width:500px){
+				    nav a{font:normal 18px arial;}
+				}
+			}
+			
+		</style>
+	</head>
+<body>
+    <header>
+        <h1 id="logo">logo</h1>
+		    <nav>
+		    <a href="#">HOME</a>
+			<a href="#">PRODUTOS</a>
+			<a href="#">EMPRESA</a>
+			<a href="#">CONTATO</a>
+		    </nav>
+	</header>
+	<section>
+	    <div id="div1"></div>
+		<div id="div2"></div>
+	</section>
+</body></html>
